@@ -1,0 +1,64 @@
+body {
+  /* Fondo rosa vibrante característico de Iron Dames */
+  background-color: #f031aa; 
+  color: #ffffff; 
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Usamos un negro/gris muy oscuro para el subtítulo para romper el rosa y dar contraste */
+.iron-dames-text {
+  color: #111111; 
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Badge estilizado contrastado en negro con texto blanco */
+.coming-soon-badge {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 0.6rem 2.2rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.academic-tag {
+  opacity: 0.85;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+/* Ocultar el aviso por defecto en pantallas medianas y grandes (Desktop/Tablets) */
+.mobile-warning {
+  display: none;
+}
+
+/* Mostrar la advertencia solo en dispositivos móviles (pantallas menores a 768px) */
+@media (max-width: 767.98px) {
+  .mobile-warning {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1050;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Ajuste de margen superior para que el contenido no quede tapado por la alerta */
+  main {
+    padding-top: 3.5rem !important;
+  }
+}
